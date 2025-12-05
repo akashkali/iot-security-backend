@@ -1,0 +1,164 @@
+[
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "deviceId",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "temperature",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "humidity",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "gasLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "co2Level",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "airQuality",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "soundLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "motionDetected",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "lightIntensity",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "vibrationLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "deviceBattery",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bool",
+          "name": "isAnomaly",
+          "type": "bool"
+        }
+      ],
+      "name": "storeData",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "dataRecords",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "deviceId",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "temperature",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "humidity",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "gasLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "co2Level",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "airQuality",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "soundLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "motionDetected",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "lightIntensity",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "vibrationLevel",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "deviceBattery",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bool",
+          "name": "isAnomaly",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "dataCounter",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ]
+  
+  
